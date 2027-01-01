@@ -1,0 +1,23 @@
+NEURAVIT Polar 01.7 | DSP | Node v24.24.0
+NEURAVIT-Polar-UI01.html SHA-256 f4109ed6e34bd64278303642f91db425efe508b7c9df79f507ae72e3e2a2ed01
+PASS | Acordes | 5520 casos de tríadas y séptimas en 12 tonos, inversiones y duplicados
+PASS | Solfeggio | 540000 sorteos en 60000 ciclos de nueve proporciones a 528, 264 y 432 Hz
+PASS | 44100 Hz | Acorde completo a 1/1 | 72 → 120 → 240 → 30 BPM | 16 capas, retirada, sustitución y STOP
+PASS | 44100 Hz | Arpegio a corcheas, cuatro octavas, seis velocidades de PAN y cola tras STOP
+PASS | 44100 Hz | 30 BPM | 3/8 | 132300 muestras | feedback 59 % | alternancia L/R
+PASS | 44100 Hz | 72 BPM | 3/8 | 55125 muestras | feedback 59 % | alternancia L/R
+PASS | 44100 Hz | 120 BPM | 3/8 | 33075 muestras | feedback 59 % | alternancia L/R
+PASS | 44100 Hz | 240 BPM | 3/8 | 16538 muestras | feedback 59 % | alternancia L/R
+PASS | 48000 Hz | Acorde completo a 1/1 | 72 → 120 → 240 → 30 BPM | 16 capas, retirada, sustitución y STOP
+PASS | 48000 Hz | Arpegio a corcheas, cuatro octavas, seis velocidades de PAN y cola tras STOP
+PASS | 48000 Hz | 30 BPM | 3/8 | 144000 muestras | feedback 59 % | alternancia L/R
+PASS | 48000 Hz | 72 BPM | 3/8 | 60000 muestras | feedback 59 % | alternancia L/R
+PASS | 48000 Hz | 120 BPM | 3/8 | 36000 muestras | feedback 59 % | alternancia L/R
+PASS | 48000 Hz | 240 BPM | 3/8 | 18000 muestras | feedback 59 % | alternancia L/R
+PASS | 96000 Hz | Acorde completo a 1/1 | 72 → 120 → 240 → 30 BPM | 16 capas, retirada, sustitución y STOP
+PASS | 96000 Hz | Arpegio a corcheas, cuatro octavas, seis velocidades de PAN y cola tras STOP
+PASS | 96000 Hz | 30 BPM | 3/8 | 288000 muestras | feedback 59 % | alternancia L/R
+PASS | 96000 Hz | 72 BPM | 3/8 | 120000 muestras | feedback 59 % | alternancia L/R
+PASS | 96000 Hz | 120 BPM | 3/8 | 72000 muestras | feedback 59 % | alternancia L/R
+PASS | 96000 Hz | 240 BPM | 3/8 | 36000 muestras | feedback 59 % | alternancia L/R
+PASS | Ensayos de los motores DSP completados

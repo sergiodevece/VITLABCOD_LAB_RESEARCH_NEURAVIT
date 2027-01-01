@@ -1,0 +1,5 @@
+NEURAVIT Polar 01.7 | Una nota | SHA-256 f4109ed6e34bd64278303642f91db425efe508b7c9df79f507ae72e3e2a2ed01
+Chromium 158.0.8127.0
+PASS | 9 respuestas | valores de referencia 285 528 963 174 396 639 852 741 417
+PASS | 35 s hasta STOP, 25 s de cola | pico previo -20.162 dBFS
+PASS | 60 s | 48 kHz | estéreo PCM 24 bits | SHA-256 WAV 313af1e5ce176afdcbe18dfb662654089ebb6c837d971654a1edaf81919db0e6

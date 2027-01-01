@@ -1,0 +1,19 @@
+NEURAVIT Polar 01.7 | SHA-256 f4109ed6e34bd64278303642f91db425efe508b7c9df79f507ae72e3e2a2ed01
+Python 3.12.16 | Playwright 1.62.0
+chromium 158.0.8127.0
+PASS keyboard (0.78 s) | 14 programas, 5 ondas, 8 potes, octava sin reinicio, Hold y Esc
+PASS abx (2.19 s) | 6 pares, 12 señales de 3 s a RMS 0,105 y 1 respuesta simulada
+PASS touch (1.88 s) | 320 px, 9 pads, Hold, deshacer y sustituir
+PASS midi (2.96 s) | MIDI simulado, 36 capturas, capas 21–36, reloj a 120 BPM y CC 123/120
+PASS bloom (5.34 s) | Solfeggio y acorde a 1/1, AudioWorkletNode, PAN, filtro, cola tras STOP, rearme y PANIC
+PASS 5 casos, sin red ni hardware MIDI.
+
+NEURAVIT Polar 01.7 | SHA-256 f4109ed6e34bd64278303642f91db425efe508b7c9df79f507ae72e3e2a2ed01
+Python 3.12.16 | Playwright 1.62.0
+webkit 26.5
+PASS keyboard (3.09 s) | 14 programas, 5 ondas, 8 potes, octava sin reinicio, Hold y Esc
+PASS abx (4.13 s) | 6 pares, 12 señales de 3 s a RMS 0,105 y 1 respuesta simulada
+PASS touch (10.41 s) | 320 px, 9 pads, Hold, deshacer y sustituir
+PASS midi (2.54 s) | MIDI simulado, 36 capturas, capas 21–36, reloj a 120 BPM y CC 123/120
+PASS bloom (9.08 s) | Solfeggio y acorde a 1/1, AudioWorkletNode, PAN, filtro, cola tras STOP, rearme y PANIC
+PASS 5 casos, sin red ni hardware MIDI.

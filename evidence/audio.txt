@@ -1,0 +1,9 @@
+PASS | NEURAVIT-Arpegio-AB.flac | 46 s | 2208000 frames | SHA-256 WAV
+PASS | NEURAVIT-Bloom-1-1.flac | 47 s | 2256000 frames | SHA-256 WAV
+PASS | NEURAVIT-Bloom-Capas.flac | 51 s | 2448000 frames | SHA-256 WAV
+PASS | NEURAVIT-Bloom-Infinito.flac | 76 s | 3648000 frames | SHA-256 WAV
+PASS | NEURAVIT-Bloom-Pan.flac | 46 s | 2208000 frames | SHA-256 WAV
+PASS | NEURAVIT-Bloom-Solfeggio.flac | 46 s | 2208000 frames | SHA-256 WAV
+PASS | NEURAVIT-Espacio-Bruma-de-sal.flac | 32 s | 1536000 frames | SHA-256 WAV
+PASS | NEURAVIT-Polar-01.7-Una-nota.flac | 60 s | 2880000 frames | SHA-256 WAV
+PASS | 8 archivos | 404 s | estéreo PCM 24 bits a 48000 Hz
