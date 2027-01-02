@@ -1,0 +1,20 @@
+macOS 26 / Xcode / AU aumu NrvP Vtlc / Pedalboard 0.9.26
+Architectures arm64 and x86_64 in both binaries. Ad hoc signatures verified.
+AU   SHA-256 753c6fb25325d325d535efa93e137f8be760a66985d08a0a3c214c9b5d85b37a
+VST3 SHA-256 e43d1bbd49b7d7785cb8e87913fbbe695069443143f4f67498a2a9bf767fa3b1
+AU VALIDATION SUCCEEDED.
+PASS VST3 instrument and vendor
+PASS 14 program names
+PASS zero reported latency
+PASS MIDI A4 432 Hz, 44100 Hz, block 64
+PASS MIDI A4 432 Hz, 48000 Hz, block 256
+PASS MIDI A4 432 Hz, 96000 Hz, block 1024
+PASS state recall
+PASS 60 s stereo, finite, peak below ceiling
+PASS stereo BLOOM after key release
+PASS STOP preserves a fading tail
+Peak -22.11 dBFS
+00-02 s RMS L/R -41.69 -38.01
+02-35 s RMS L/R -35.94 -35.88
+35-40 s RMS L/R -42.13 -42.64
+55-60 s RMS L/R -134.8 -138.05

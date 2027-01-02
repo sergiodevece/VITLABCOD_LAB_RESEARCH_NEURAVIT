@@ -1,0 +1,12 @@
+5.33333 s   639/528
+8.66667 s   174/528
+12 s   528/528
+15.3333 s   285/528
+18.6667 s   741/528
+22 s   963/528
+25.3333 s   396/528
+28.6667 s   417/528
+32 s   852/528
+Web peak -3.22 dBFS, sustained RMS -16.95 dBFS
+Native peak -3.79 dBFS, sustained RMS -16.95 dBFS
+27711d5d5768246b825d364368e9feb1458dd671b6adec21c37b9a6d561bb98c
