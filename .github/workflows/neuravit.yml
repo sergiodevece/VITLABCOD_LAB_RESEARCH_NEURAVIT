@@ -9,7 +9,7 @@ permissions:
 jobs:
   mac:
     name: macOS universal · AU y VST3
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
@@ -26,12 +26,13 @@ jobs:
           mkdir package
           for name in AU/NEURAVIT.component VST3/NEURAVIT.vst3; do
             src="build/Neuravit_artefacts/Release/$name"
-            lipo -verify_arch arm64 x86_64 "$src/Contents/MacOS/NEURAVIT"
+            lipo "$src/Contents/MacOS/NEURAVIT" -archs
+            lipo "$src/Contents/MacOS/NEURAVIT" -verify_arch arm64 x86_64
             codesign --force --sign - --timestamp=none "$src"
             codesign --verify --strict --verbose "$src"
             ditto "$src" "package/${name#*/}"
           done
-          ditto -c -k --sequesterRsrc package NEURAVIT-Polar-N01-macOS-Universal.zip
+          (cd package && /usr/bin/zip -qr -y ../NEURAVIT-Polar-N01-macOS-Universal.zip NEURAVIT.component NEURAVIT.vst3)
       - uses: actions/upload-artifact@v4
         with:
           name: NEURAVIT-macOS-Universal
@@ -48,7 +49,13 @@ jobs:
             sleep 3
           done
           auval -v aumu NrvP Vtlc
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: "python -m pip install --only-binary=:all: pedalboard==0.9.26 numpy==2.3.5"
+      - run: python native/qa/host.py package/NEURAVIT.vst3
   win:
+    if: ${{ !contains(github.event.head_commit.message, '[mac-only]') }}
     name: Windows x64 · VST3
     runs-on: windows-2022
     timeout-minutes: 30
@@ -66,5 +73,11 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: NEURAVIT-Windows-x64
-          path: build/Neuravit_artefacts/Release/VST3/
+          path: build/Neuravit_artefacts/Release/VST3/NEURAVIT.vst3/Contents/x86_64-win/NEURAVIT.vst3
           if-no-files-found: error
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: "python -m pip install --only-binary=:all: pedalboard==0.9.26 numpy==2.3.5"
+      - run: python native/qa/host.py build/Neuravit_artefacts/Release/VST3/NEURAVIT.vst3/Contents/x86_64-win/NEURAVIT.vst3

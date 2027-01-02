@@ -1,0 +1,19 @@
+PE x64 / Windows Server 2022 / Visual Studio 2022
+SHA-256 bde46cc9641c69376ef1a09c672d44810e420d90535577c9ece9fc0281ec115d
+Pedalboard 0.9.26. Bundle folder scan failed. Inner file and standalone copy passed.
+Standalone NEURAVIT.vst3
+PASS VST3 instrument and vendor
+PASS 14 program names
+PASS zero reported latency
+PASS MIDI A4 432 Hz, 44100 Hz, block 64
+PASS MIDI A4 432 Hz, 48000 Hz, block 256
+PASS MIDI A4 432 Hz, 96000 Hz, block 1024
+PASS state recall
+PASS 60 s stereo, finite, peak below ceiling
+PASS stereo BLOOM after key release
+PASS STOP preserves a fading tail
+Peak -21.36 dBFS
+00-02 s RMS L/R -41.69 -38.01
+02-35 s RMS L/R -35.96 -35.74
+35-40 s RMS L/R -42.82 -41.88
+55-60 s RMS L/R -138.61 -137.19
