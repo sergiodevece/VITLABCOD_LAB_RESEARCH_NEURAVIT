@@ -1,0 +1,6 @@
+PASS hold, harmony, 9 solo ratios, stop, replace and 20000 random events
+PASS 20 tempo/rate combinations
+PASS 32 captures, 8 keys each, 16 rolling layers and undo
+PASS space, STOP and reset at 44100 Hz. Peak 0.0684939, tail 0.0205587, late 0.000734398
+PASS space, STOP and reset at 48000 Hz. Peak 0.0673028, tail 0.021157, late 0.000715379
+PASS space, STOP and reset at 96000 Hz. Peak 0.0703177, tail 0.021133, late 0.000886473

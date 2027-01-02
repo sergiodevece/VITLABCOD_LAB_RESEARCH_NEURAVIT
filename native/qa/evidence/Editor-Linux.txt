@@ -1,0 +1,14 @@
+Patch 1: render, keyboard, BLOOM, slider OK
+Patch 2: render, keyboard, BLOOM, slider OK
+Patch 3: render, keyboard, BLOOM, slider OK
+Patch 4: render, keyboard, BLOOM, slider OK
+Patch 5: render, keyboard, BLOOM, slider OK
+Patch 6: render, keyboard, BLOOM, slider OK
+Patch 7: render, keyboard, BLOOM, slider OK
+Patch 8: render, keyboard, BLOOM, slider OK
+Patch 9: render, keyboard, BLOOM, slider OK
+Patch 10: render, keyboard, BLOOM, slider OK
+Patch 11: render, keyboard, BLOOM, slider OK
+Patch 12: render, keyboard, BLOOM, slider OK
+Patch 13: render, keyboard, BLOOM, slider OK
+Patch 14: render, keyboard, BLOOM, slider OK

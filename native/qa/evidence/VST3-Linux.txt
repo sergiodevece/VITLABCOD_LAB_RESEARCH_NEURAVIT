@@ -1,0 +1,15 @@
+PASS VST3 instrument and vendor
+PASS 14 program names
+PASS zero reported latency
+PASS MIDI A4 432 Hz, 44100 Hz, block 64
+PASS MIDI A4 432 Hz, 48000 Hz, block 256
+PASS MIDI A4 432 Hz, 96000 Hz, block 1024
+PASS state recall
+PASS 60 s stereo, finite, peak below ceiling
+PASS stereo BLOOM after key release
+PASS STOP preserves a fading tail
+Peak -21.64 dBFS
+00-02 s RMS L/R -41.69 -38.01
+02-35 s RMS L/R -36.1 -35.95
+35-40 s RMS L/R -43.38 -43.91
+55-60 s RMS L/R -135.5 -137.88
